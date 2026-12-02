@@ -91,15 +91,4 @@ if st.button('Submit'):
           f'An error occurred during prediction. Please check your inputs. (Error:'
           f' {e})'
       )
-'''
-st.title("Loan Approval decission")
-# #st.write("stream lite is a open source application.")
-name = st.text_input("enter your name :")
-income = st.text_input("enter your income :")
-score = st.text_input("enter your Score:")
-if st.button("Submit"):
-  st.success(f"Thank you {name}, your information has been submitted!")
-# source /Users/shauryanagala/Python_AI_Project/projenv/bin/activate
-# cd File_handling
-# /Users/shauryanagala/Python_AI_Project/projenv/bin/streamlit run streamlite_test.py
-'''
+
