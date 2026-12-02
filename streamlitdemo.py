@@ -50,7 +50,7 @@ model = DecisionTreeClassifier(criterion='gini', random_state=42)
 model.fit(X, y)
 
 # 5. Streamlit User Interface
-st.title('CredEval AI: Loan Decision Portal")')
+st.title('Loan Decision Portal')
 
 name = st.text_input('Enter your name:')
 income = st.text_input('Enter your income (in Lakhs):')
