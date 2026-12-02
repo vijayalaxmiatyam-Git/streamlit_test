@@ -50,7 +50,7 @@ model = DecisionTreeClassifier(criterion='gini', random_state=42)
 model.fit(X, y)
 
 # 5. Streamlit User Interface
-st.title('Loan Decision Portal')
+st.title('DecisionTree: Loan Decision Portal')
 
 name = st.text_input('Enter your name:')
 income = st.text_input('Enter your income (in Lakhs):')
@@ -67,7 +67,7 @@ if st.button('Submit'):
       income_val = float(income)
       credit_val = int(credt_score)
 
-      # Encode 'Yes'/'No' using the same LabelEncoder instance
+      # Encode 'Yes'/'No' using the same LabelEncoder instance: 1/ 0
       encoded_loan = le.transform([existing_loan_input.strip().capitalize()])[0]
 
       # Create DataFrame with exact column names used during training
